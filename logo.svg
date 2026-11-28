@@ -1,0 +1,30 @@
+<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#37474F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2979FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Shield background -->
+  <path d="M20 2L5 8v10c0 9.25 6.34 17.99 15 20 8.66-2.01 15-10.75 15-20V8L20 2z" 
+        fill="url(#shieldGradient)" 
+        stroke="#1A237E" 
+        stroke-width="0.5"/>
+  
+  <!-- Inner shield highlight -->
+  <path d="M20 4L7 9v8c0 7.5 5.2 14.5 13 16 7.8-1.5 13-8.5 13-16V9L20 4z" 
+        fill="rgba(255,255,255,0.1)"/>
+  
+  <!-- Z letter -->
+  <path d="M12 14h10l-8 6h8v2H12l8-6H12v-2z" 
+        fill="white" 
+        font-family="Arial Black" 
+        font-weight="bold"/>
+  
+  <!-- Check mark -->
+  <path d="M16 24l-3-3 1.41-1.41L16 21.17l6.59-6.58L24 16l-8 8z" 
+        fill="#2E7D32" 
+        stroke="white" 
+        stroke-width="0.5"/>
+</svg>
